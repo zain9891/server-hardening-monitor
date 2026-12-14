@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-14T10:26:47.638530+00:00",
+  "generated_at_utc": "2026-12-14T10:32:43.842319+00:00",
   "log_source": "/var/log/nginx/access.log",
   "summary": {
-    "total_requests": 3,
-    "total_bytes_sent": 777,
+    "total_requests": 4,
+    "total_bytes_sent": 939,
     "unique_ips": 1,
-    "client_errors_4xx": 1,
+    "client_errors_4xx": 2,
     "server_errors_5xx": 0,
     "unparsed_lines": 0
   },
   "http_methods": {
     "HEAD": 1,
-    "GET": 2
+    "GET": 3
   },
   "status_codes": {
     "200": 2,
-    "404": 1
+    "404": 2
   },
   "top_5_ips": [
     {
       "ip": "::1",
-      "requests": 3
+      "requests": 4
     }
   ],
   "top_5_paths": [
@@ -30,6 +30,10 @@
     },
     {
       "path": "/missing-page",
+      "requests": 1
+    },
+    {
+      "path": "/systemd-live-test",
       "requests": 1
     }
   ]
