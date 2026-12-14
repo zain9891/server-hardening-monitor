@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Daily NGINX Log Monitor and Git Push
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+RandomizedDelaySec=60
+
+[Install]
+WantedBy=timers.target

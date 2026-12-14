@@ -1,0 +1,13 @@
+[Unit]
+Description=Daily NGINX Access Log Analyzer and Git Report Pusher
+After=network-online.target nginx.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=zainul
+Group=zainul
+WorkingDirectory=/home/zainul/server-hardening-monitor
+ExecStart=/home/zainul/server-hardening-monitor/scripts/run_daily_report.sh
+StandardOutput=journal
+StandardError=journal
